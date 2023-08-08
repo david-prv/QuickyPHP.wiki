@@ -83,4 +83,59 @@ App::route("GET", "/", function (Request $request, Response $response) {
     return $response;
 });
 ```
-For more details, check the Router-section of this wiki.
+For more details, consult the Router-section below or the dedicated chapter in this wiki.
+
+## Basic Configuration
+Configuration-File: `/resources/config/config.json` (don't confuse with `default.json`, which is used for config rollbacks)
+```json
+{
+  "project": {
+    "name": "Quicky - PHP Framework",
+    "author": "Your Name",
+    "version": "0.0.4-pre",
+    "env": "development"
+  },
+  "cache": {
+    "enabled": true,
+    "expires": 3600,
+    "path": "/cache"
+  },
+  "views": "/resources/views",
+  "storage": "/storage",
+  "logs": "/storage/logs",
+  "legacy-check": true
+}
+```
+
+**project.name**
+> The project's title/name
+
+**project.author**
+> Your name or the name of your company
+
+**project.version**
+> Defines the QuickyPHP version, but can also be used to represent the version of your project
+
+**project.env**
+> Defines the current state of the application. Depending on that state, the framework will automatically set error handlers for production systems, such that a dirty crash is being catched.
+
+**cache.enabled**
+> Enable/Disable caching in general
+
+**cache.expires**
+> Iff available, this integer will be used as cache expiration time
+
+**cache.path**
+> Defines the location for temporary cache files
+
+**views**
+> Defines the location for the view related files (HTML5 templates)
+
+**storage**
+> Defines the location for the file storage
+
+**logs**
+> Defines the location for the QuickyPHP logs
+
+**legacy-check**
+> Defines whether the framework should check and complain about the currently used PHP version
