@@ -12,9 +12,9 @@ The framework has the sense to be structured as simple as possible, to be easily
 
 ## Table of Contents
 * [Installation](https://github.com/david-prv/QuickyPHP/wiki/Installation)
-* [Running Time]()
-* [Trouble Shooting]()
-* [Getting Started]()
+* [Running Time](https://github.com/david-prv/QuickyPHP/wiki/Running-Time)
+* [Trouble Shooting](https://github.com/david-prv/QuickyPHP/wiki/Trouble-Shooting)
+* [Getting Started](https://github.com/david-prv/QuickyPHP/wiki/Getting-Started)
     * [CLI]()
     * [First Application]()
     * [Successful Bootstrapping]()
